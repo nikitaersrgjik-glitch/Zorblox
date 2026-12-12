@@ -6,7 +6,7 @@
 <!--<![endif]-->
 <head data-machine-id="e93e5086-770b-3a62-ac2f-ac53c66326c2">
     <!-- MachineID: e93e5086-770b-3a62-ac2f-ac53c66326c2 -->
-    <title>AGirlJenniferking1 - Roblox</title>
+    <title>Zorblox | Zorblox</title>
 
 <meta http-equiv="X-UA-Compatible" content="IE=edge,requiresActiveX=true" />
 <meta charset="UTF-8">
@@ -53,8 +53,8 @@
 
     <meta name="user-data"
           data-userid="1"
-          data-name="Zorblox"
-          data-displayName="Zorblox"
+          data-name="AGirlJenniferking1"
+          data-displayName="nikita"
           data-isunder13="false" 
           data-created="11/03/2026 11:12:31" 
           data-ispremiumuser="true"
@@ -392,10 +392,6 @@
 <body id="rbx-body" dir="ltr" class="rbx-body  theme-default  builder-font" data-performance-relative-value="0.005" data-internal-page-name="Profile" data-send-event-percentage="0">
     <script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="Theme" data-bundle-source="Main" src="https://js.rbxcdn.com/dba157ce2c065c9e63b3196a1297ea9accb0bd203ee564088eeec92586ee0f35-Theme.js"></script>
 
-
-    
-    <meta name="csrf-token" data-token="Wf7qh00ffWul" />
-
     
     <script src="https://roblox.com/js/hsts.js?v=5" type="text/javascript" id="hsts" async></script>
 
@@ -453,7 +449,18 @@
             
 
 
-<div class="profile-platform-container" data-profile-type="User" data-profile-id="1"></div>
+<div id="zorblox-home-view" class="zorblox-page-view" hidden>
+  <div class="zorblox-home-heading"><div class="zorblox-home-kicker">ZORBLOX</div><h1>Home</h1></div>
+  <section class="zorblox-empty-games" aria-live="polite">
+    <div class="zorblox-empty-icon" aria-hidden="true">▦</div>
+    <h2>Пока нет игр</h2>
+    <p>Главная страница пока недоступна. Игры появятся здесь позже.</p>
+    <span class="zorblox-status">NOT AVAILABLE YET</span>
+  </section>
+</div>
+<div id="zorblox-profile-view" class="zorblox-page-view">
+  <div class="profile-platform-container" data-profile-type="User" data-profile-id="1"></div>
+</div>
 
         </div>
     </main><!--Bootstrap Footer React Component -->
@@ -1031,6 +1038,52 @@
  setInterval(setAvatar,1200);
 })();
 </script>
+
+<style id="zorblox-combined-styles">
+  .zorblox-page-view[hidden]{display:none!important}
+  #zorblox-home-view{max-width:1180px;margin:0 auto;padding:34px 24px 80px;color:var(--text-color,#191b1f);font-family:Builder Sans,Arial,sans-serif;}
+  .zorblox-home-heading{margin:8px 0 30px}
+  .zorblox-home-kicker{font-size:12px;font-weight:800;letter-spacing:3px;color:#777;margin-bottom:8px}
+  .zorblox-home-heading h1{font-size:34px;line-height:1.15;font-weight:750;margin:0;color:inherit}
+  .zorblox-empty-games{min-height:360px;border:1px solid rgba(120,120,120,.2);border-radius:16px;background:rgba(127,127,127,.045);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:36px 20px;}
+  .zorblox-empty-icon{width:64px;height:64px;border-radius:18px;background:rgba(120,120,120,.12);display:grid;place-items:center;font-size:30px;color:#777;margin-bottom:18px}
+  .zorblox-empty-games h2{font-size:22px;margin:0 0 9px;font-weight:700}
+  .zorblox-empty-games p{font-size:15px;color:#777;max-width:440px;margin:0;line-height:1.5}
+  .zorblox-status{margin-top:22px;border-radius:30px;padding:7px 12px;background:rgba(120,120,120,.12);font-size:10px;font-weight:800;letter-spacing:1.2px;color:#777}
+</style>
+<script id="zorblox-local-navigation">
+(function(){
+  const home=document.getElementById('zorblox-home-view');
+  const profile=document.getElementById('zorblox-profile-view');
+  if(!home||!profile)return;
+  function showPage(which){
+    const isHome=which==='home';
+    home.hidden=!isHome;
+    profile.hidden=isHome;
+    document.title=isHome?'Home | Zorblox':'Zorblox | Profile';
+    document.body.dataset.internalPageName=isHome?'Home':'Profile';
+    try{history.pushState({zorbloxPage:which},'',isHome?'#home':'#profile')}catch(e){}
+    window.scrollTo({top:0,behavior:'instant'});
+  }
+  function isProfileLink(a){
+    const href=(a.getAttribute('href')||'').toLowerCase();
+    const label=((a.innerText||'')+' '+(a.getAttribute('aria-label')||'')+' '+(a.getAttribute('title')||'')).toLowerCase();
+    return /\/users\/|\/profile|profile|\bmy profile\b/.test(href+' '+label);
+  }
+  document.addEventListener('click',function(e){
+    const a=e.target.closest('a');
+    if(!a)return;
+    const href=(a.getAttribute('href')||'').toLowerCase();
+    const isLogo=a.id==='nav-logo-link'||a.classList.contains('navbar-brand');
+    const isHome=href==='/home'||href.endsWith('#home')||isLogo||/\bhome\b/.test((a.innerText||'').toLowerCase());
+    if(isHome){e.preventDefault();showPage('home');return;}
+    if(isProfileLink(a)){e.preventDefault();showPage('profile');return;}
+  },true);
+  window.addEventListener('popstate',function(e){showPage(e.state&&e.state.zorbloxPage==='profile'?'profile':'home')});
+  if(location.hash==='#home')showPage('home');
+})();
+</script>
+
 </body>
 </html>
 
