@@ -414,8 +414,24 @@
 
 <div id="navigation-container" class="builder-font"
     data-number-of-autocomplete-suggestions="7">
-    <div id="top-app-banner"></div> <div id="header" class="navbar-fixed-top rbx-header" role="navigation"> <div class="container-fluid"> <div class="rbx-navbar-header"> <div id="header-menu-icon" class="rbx-nav-collapse"> <button type="button" class="btn-navigation-nav-menu-md menu-button"> <span class="icon-nav-menu"></span> </button> </div> <div class="navbar-header"> <a id="nav-logo-link" class="navbar-brand" href="/home"> <span class="icon-logo"></span><span class="icon-logo-r"></span> </a> <div id="age-badge-container"></div> </div> </div> <ul class="nav rbx-navbar hidden-xs hidden-sm col-md-5 col-lg-4"> <li> <a id="nav-charts-md-link" class="font-header-2 nav-menu-title text-header" href="/charts">Charts</a> </li> <li> <a id="nav-marketplace-md-link" class="font-header-2 nav-menu-title text-header" href="/catalog">Marketplace</a> </li> <li> <a id="header-develop-md-link" class="font-header-2 nav-menu-title text-header" href="/develop">Create</a> </li>   <li id="navigation-robux-container"></li> </ul> <ul class="nav rbx-navbar hidden-md hidden-lg col-xs-12"> <li> <a id="nav-charts-sm-link" class="font-header-2 nav-menu-title text-header" href="/charts">Charts</a> </li> <li> <a id="nav-marketplace-sm-link" class="font-header-2 nav-menu-title text-header" href="/catalog">Marketplace</a> </li> <li> <a id="header-develop-sm-link" class="font-header-2 nav-menu-title text-header" href="/develop">Create</a> </li>   <li id="navigation-robux-mobile-container"></li> </ul> <div id="right-navigation-header"></div> </div> </div> <div id="left-navigation-container"></div> <div id="verificationUpsell-container"> <div verificationUpsell-container></div> </div> <div id="phoneVerificationUpsell-container"> <div phoneVerificationUpsell-container></div> </div> <div id="contactMethodPrompt-container"> <div contactMethodPrompt-container></div> </div> <div id="navigation-account-switcher-container"> <div navigation-account-switcher-container></div> </div> 
+    <div id="top-app-banner"></div> <div id="header" class="navbar-fixed-top rbx-header" role="navigation"> <div class="container-fluid"> <div class="rbx-navbar-header"> <div id="header-menu-icon" class="rbx-nav-collapse"> <button type="button" class="btn-navigation-nav-menu-md menu-button"> <span class="icon-nav-menu"></span> </button> </div> <div class="navbar-header"> <a id="nav-logo-link" class="navbar-brand" href="/home"> <span class="icon-logo"></span><span class="icon-logo-r"></span> </a> <div id="age-badge-container"></div> </div> </div> <ul class="nav rbx-navbar hidden-xs hidden-sm col-md-5 col-lg-4"> <li><a id="nav-plus-md-link" class="font-header-2 nav-menu-title text-header" href="/plus">Zorblox Plus</a></li>   <li id="navigation-robux-container"></li> </ul> <ul class="nav rbx-navbar hidden-md hidden-lg col-xs-12"> <li><a id="nav-plus-sm-link" class="font-header-2 nav-menu-title text-header" href="/plus">Zorblox Plus</a></li>   <li id="navigation-robux-mobile-container"></li> </ul> <div id="right-navigation-header"></div> </div> </div> <div id="left-navigation-container"></div> <div id="verificationUpsell-container"> <div verificationUpsell-container></div> </div> <div id="phoneVerificationUpsell-container"> <div phoneVerificationUpsell-container></div> </div> <div id="contactMethodPrompt-container"> <div contactMethodPrompt-container></div> </div> <div id="navigation-account-switcher-container"> <div navigation-account-switcher-container></div> </div> 
 
+</div>
+<div id="zorblox-navigation">
+  <nav class="zn-top" aria-label="Навигация Zorblox">
+    <a href="#home" data-zpage="home">Главная</a>
+    <a href="#marketplace" data-zpage="marketplace">Marketplace</a>
+    <a href="#charts" data-zpage="charts">Charts</a>
+    <a href="#friends" data-zpage="friends">Друзья</a>
+    <a href="#profile" data-zpage="profile">Профиль</a>
+    <a href="#redeem" data-zpage="redeem">Промокоды</a>
+    <a href="#transactions" data-zpage="transactions">Транзакции</a>
+  </nav>
+  <aside class="zn-side">
+    <div class="zn-side-title">ZORBLOX</div>
+    <a href="#daily" data-zpage="daily"><span>▣</span> Ежедневные Zorbux</a>
+    <a href="#plus" data-zpage="plus"><span>✦</span> Zorblox Plus</a>
+  </aside>
 </div>
     <main class="container-main content-no-ads 
                 
@@ -457,6 +473,45 @@
     <p>Главная страница пока недоступна. Игры появятся здесь позже.</p>
     <span class="zorblox-status">NOT AVAILABLE YET</span>
   </section>
+</div>
+
+<div id="zorblox-plus-view" class="zorblox-page-view" hidden>
+  <main class="zp-shell">
+    <section class="zp-hero">
+      <div class="zp-hero-glow"></div>
+      <div class="zp-topline"><span class="zp-brand-mark">R</span><span>ZORBLOX MEMBERSHIP</span><span class="zp-live-pill">PLUS</span></div>
+      <div class="zp-hero-copy">
+        <div class="zp-eyebrow">БОЛЬШЕ ВОЗМОЖНОСТЕЙ. БОЛЬШЕ СТАТУСА.</div>
+        <h1>Твой мир.<br><span>Твой Zorblox Plus.</span></h1>
+        <p>Открой эксклюзивный статус, получи золотой значок R возле ника и выделяйся среди остальных игроков.</p>
+        <div class="zp-price-line"><strong>500</strong><span><b>Zorbux</b><br>на 30 дней</span></div>
+        <button id="zplus-buy" class="zp-buy" type="button"><span>Получить Zorblox Plus</span><b>→</b></button>
+        <div id="zplus-status" class="zp-status" aria-live="polite">Проверяем статус подписки…</div>
+      </div>
+      <div class="zp-emblem" aria-hidden="true"><div class="zp-emblem-ring"><span>R</span></div><small>PLUS MEMBER</small></div>
+    </section>
+
+    <section class="zp-status-card">
+      <div class="zp-status-icon">✦</div>
+      <div class="zp-status-copy"><strong id="zplus-membership-title">Твой статус</strong><span id="zplus-membership-detail">Оформи Plus, чтобы получить эксклюзивный значок.</span></div>
+      <span class="zp-status-chip" id="zplus-membership-chip">FREE</span>
+    </section>
+
+    <section class="zp-section">
+      <div class="zp-heading"><div><span>ПРЕИМУЩЕСТВА</span><h2>Что входит в Plus</h2></div><p>Премиальный статус Zorblox</p></div>
+      <div class="zp-benefits">
+        <article class="zp-benefit zp-benefit-featured"><div class="zp-benefit-icon zp-gold">R</div><div><h3>Эксклюзивный значок R</h3><p>Золотой значок рядом с твоим ником в профиле. Его видят другие пользователи.</p></div><span class="zp-included">ВКЛЮЧЕНО</span></article>
+        <article class="zp-benefit"><div class="zp-benefit-icon">✧</div><div><h3>Особый статус Plus</h3><p>Твой профиль показывает, что у тебя активна подписка Zorblox Plus.</p></div></article>
+        <article class="zp-benefit"><div class="zp-benefit-icon">◈</div><div><h3>Премиальное оформление</h3><p>Специальная страница участника и аккуратное выделение твоего статуса.</p></div></article>
+      </div>
+    </section>
+
+    <section class="zp-bottom">
+      <div><span class="zp-bottom-kicker">ПРОСТО И ПОНЯТНО</span><h2>Один статус — на целый месяц.</h2><p>Подписка действует 30 дней. После окончания её можно оформить снова.</p></div>
+      <div class="zp-bottom-price"><strong>500</strong><span>Zorbux / 30 дней</span><button id="zplus-buy-secondary" type="button">Оформить Plus</button></div>
+    </section>
+    <p class="zp-footnote">Zorblox Plus — внутренняя подписка проекта. Оплата списывается в Zorbux, не в настоящих Robux Roblox.</p>
+  </main>
 </div>
 <div id="zorblox-profile-view" class="zorblox-page-view">
   <div class="profile-platform-container" data-profile-type="User" data-profile-id="1"></div>
@@ -528,6 +583,22 @@
   </div>
 </div>
 
+<div id="zorblox-charts-view" class="zorblox-page-view" hidden>
+  <div class="zmarket-page zcharts-page">
+    <div class="zmarket-heading"><div><div class="zmarket-kicker">ZORBLOX</div><h1>Charts</h1><p>Discover popular experiences and see live player counts.</p></div></div>
+    <div class="zcharts-toolbar" role="tablist" aria-label="Chart categories">
+      <button class="zcharts-tab active" type="button" data-sort="top-playing-now">Top Playing Now</button>
+      <button class="zcharts-tab" type="button" data-sort="top-trending">Top Trending</button>
+      <button class="zcharts-tab" type="button" data-sort="up-and-coming">Up-and-Coming</button>
+      <button class="zcharts-tab" type="button" data-sort="top-revisited">Top Revisited</button>
+      <button class="zcharts-tab" type="button" data-sort="fun-with-friends">Fun With Friends</button>
+    </div>
+    <div class="zcharts-status" id="zcharts-status" aria-live="polite"><span class="zcharts-spinner"></span> Loading live charts…</div>
+    <div class="zcharts-grid" id="zcharts-grid"></div>
+    <div class="zcharts-footer"><span id="zcharts-updated">Live public chart data</span><button type="button" id="zcharts-refresh">Refresh</button></div>
+  </div>
+</div>
+
 <div id="zorblox-friends-view" class="zorblox-page-view" hidden>
   <div class="zorblox-home-heading"><div class="zorblox-home-kicker">ZORBLOX</div><h1>Friends</h1></div>
   <section class="zorblox-empty-games" aria-live="polite">
@@ -555,6 +626,28 @@
     <h3>История активаций</h3>
     <ul class="zrd-hist" id="zrd-hist"></ul>
   </section>
+</div>
+<div id="zorblox-daily-view" class="zorblox-page-view" hidden>
+  <div class="zd-page">
+    <section class="zd-hero">
+      <div class="zd-eyebrow">ZORBLOX REWARDS</div>
+      <h1>Получай Zorbux каждый день</h1>
+      <p>Заходи каждый день и забирай награду. Новый день начинается в 00:00 по московскому времени.</p>
+      <div class="zd-balance"><span>ТВОЙ БАЛАНС</span><strong>⬡ <b id="zd-balance">0</b></strong></div>
+    </section>
+    <div class="zd-section-head"><div><h2>Награды за 7 дней</h2><p>Собирай награды подряд, чтобы открыть следующий день.</p></div><span class="zd-streak" id="zd-streak">Серия: 0/7</span></div>
+    <div class="zd-rewards">
+      <div class="zd-reward"><span>День 1</span><strong>⬡ 500</strong><small>ZORBUX</small></div>
+      <div class="zd-reward"><span>День 2</span><strong>⬡ 1 000</strong><small>ZORBUX</small></div>
+      <div class="zd-reward"><span>День 3</span><strong>⬡ 5 000</strong><small>ZORBUX</small></div>
+      <div class="zd-reward"><span>День 4</span><strong>⬡ 10 000</strong><small>ZORBUX</small></div>
+      <div class="zd-reward"><span>День 5</span><strong>⬡ 50 000</strong><small>ZORBUX</small></div>
+      <div class="zd-reward"><span>День 6</span><strong>⬡ 100 000</strong><small>ZORBUX</small></div>
+      <div class="zd-reward"><span>День 7</span><strong>⬡ 500 000</strong><small>ZORBUX</small></div>
+    </div>
+    <div class="zd-claim-wrap"><div><strong id="zd-next-title">Твоя следующая награда</strong><p id="zd-next-desc">Забери награду за первый день.</p></div><button id="zd-claim" type="button">Забрать награду</button></div>
+    <p class="zd-foot">Баланс и серия сохраняются в этом браузере. Zorbux — внутренняя валюта демо-проекта, не настоящие Robux.</p>
+  </div>
 </div>
 <div id="zorblox-transactions-view" class="zorblox-page-view" hidden>
   <div class="zorblox-home-heading"><div class="zorblox-home-kicker">ZORBLOX</div><h1>Transactions</h1></div>
@@ -1413,22 +1506,122 @@
    var row=document.createElement('div');row.className='ztx-row';
    var main=document.createElement('div');main.className='ztx-row-main';
    var icon=document.createElement('div');icon.className='ztx-icon';icon.textContent='+';
-   var info=document.createElement('div');var title=document.createElement('div');title.className='ztx-title';title.textContent='Promo code redeemed';
+   var info=document.createElement('div');var title=document.createElement('div');title.className='ztx-title';title.textContent=item.type==='plus_purchase'?'Zorblox Plus — подписка':'Promo code redeemed';
    var date=document.createElement('div');date.className='ztx-date';date.textContent=item.ts?new Date(item.ts).toLocaleString():'Date unavailable';
    info.appendChild(title);info.appendChild(date);main.appendChild(icon);main.appendChild(info);
-   var amount=document.createElement('div');amount.className='ztx-amount';amount.textContent='+'+compact(item.amount)+' Zorbux';
+   var amount=document.createElement('div');amount.className='ztx-amount';amount.textContent=(Number(item.amount)<0?'−':' +')+compact(Math.abs(Number(item.amount)||0))+' Zorbux';
    row.appendChild(main);row.appendChild(amount);list.appendChild(row);
   });
  }
  window.addEventListener('storage',render);window.zorbloxRenderTransactions=render;render();
 })();
 </script>
+
+<style id="zorblox-plus-style">
+#zorblox-plus-view[hidden]{display:none!important}
+#zorblox-plus-view{width:100%;min-height:75vh;background:#f6f7f9;color:#20232b;font-family:Builder Sans,Arial,sans-serif}
+.zp-shell{max-width:1120px;width:calc(100% - 34px);margin:28px auto 64px}
+.zp-hero{position:relative;overflow:hidden;isolation:isolate;min-height:405px;border-radius:22px;padding:38px 44px;background:radial-gradient(ellipse at 82% 30%,rgba(245,199,99,.24),transparent 34%),linear-gradient(116deg,#141722 0%,#202638 58%,#3a3023 100%);color:#fff;box-shadow:0 18px 48px rgba(22,27,40,.16)}
+.zp-hero-glow{position:absolute;z-index:-1;width:410px;height:410px;right:5%;top:-110px;border-radius:50%;border:1px solid rgba(246,211,137,.16);box-shadow:0 0 0 35px rgba(246,211,137,.025),0 0 0 75px rgba(246,211,137,.02)}
+.zp-topline{display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.19em;font-weight:900;color:#e8d7ad}
+.zp-brand-mark{display:grid;place-items:center;width:27px;height:27px;border-radius:9px;background:linear-gradient(145deg,#ffe9a4,#c58a24);color:#533b12;font-size:16px;letter-spacing:0}
+.zp-live-pill{margin-left:3px;padding:5px 9px;border:1px solid rgba(242,211,142,.35);border-radius:20px;font-size:9px;letter-spacing:.12em}
+.zp-hero-copy{position:relative;z-index:2;max-width:570px;margin-top:35px}
+.zp-eyebrow,.zp-bottom-kicker{font-size:10px;letter-spacing:.18em;font-weight:900;color:#e5c779}
+.zp-hero h1{font-size:clamp(35px,5vw,55px);line-height:1.04;letter-spacing:-.04em;margin:12px 0 14px;font-weight:900}
+.zp-hero h1 span{color:#f2d48e}
+.zp-hero-copy>p{max-width:510px;color:#c9ccd5;font-size:15px;line-height:1.65;margin:0}
+.zp-price-line{display:flex;align-items:center;gap:13px;margin:21px 0 17px}
+.zp-price-line strong{font-size:39px;line-height:1;color:#fff}
+.zp-price-line span{font-size:12px;line-height:1.45;color:#d4d5da}.zp-price-line b{color:#f2d48e}
+.zp-buy{display:flex;align-items:center;justify-content:space-between;gap:26px;min-width:235px;padding:13px 17px;border:0;border-radius:10px;background:linear-gradient(110deg,#f7dfa0,#d6a94f);color:#292114;font-weight:900;cursor:pointer;box-shadow:0 7px 20px rgba(211,166,72,.2);transition:transform .18s,filter .18s}
+.zp-buy:hover{transform:translateY(-2px);filter:brightness(1.05)}.zp-buy:disabled{opacity:.6;cursor:not-allowed;transform:none}
+.zp-buy b{font-size:19px}.zp-status{font-size:12px;color:#c6c8cf;margin-top:11px;min-height:18px}
+.zp-emblem{position:absolute;right:9%;top:50%;transform:translateY(-44%);width:225px;height:225px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;opacity:.95}
+.zp-emblem-ring{width:174px;height:174px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 25%,#fff0b9,#d4a346 43%,#6f4a16 75%);box-shadow:0 0 0 9px rgba(245,211,142,.08),0 0 50px rgba(235,186,82,.2),inset 0 0 0 2px rgba(255,255,255,.55)}
+.zp-emblem-ring:before{content:"";position:absolute;width:143px;height:143px;border:1px solid rgba(86,57,14,.45);border-radius:50%}
+.zp-emblem-ring span{font-size:104px;line-height:1;font-weight:1000;color:#523811;text-shadow:0 2px 0 rgba(255,255,255,.25)}
+.zp-emblem small{font-size:9px;letter-spacing:.28em;color:#e8d7ad;font-weight:900}
+.zp-status-card{display:flex;align-items:center;gap:14px;margin:17px 0 35px;padding:17px 20px;border:1px solid #e8e9ed;border-radius:14px;background:#fff;box-shadow:0 5px 18px rgba(20,25,35,.035)}
+.zp-status-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:#fff4d9;color:#a47720;font-size:21px}
+.zp-status-copy{display:flex;flex-direction:column;gap:4px;min-width:0}.zp-status-copy strong{font-size:14px}.zp-status-copy span{font-size:12px;color:#747984}
+.zp-status-chip{margin-left:auto;padding:7px 11px;border-radius:20px;background:#f0f1f3;color:#707580;font-size:10px;font-weight:900;letter-spacing:.1em}
+.zp-status-chip.is-plus{background:#fff1cf;color:#91691a}
+.zp-heading{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:15px}
+.zp-heading>div>span{font-size:10px;letter-spacing:.17em;font-weight:900;color:#a17a2e}
+.zp-heading h2{font-size:25px;letter-spacing:-.025em;margin:5px 0 0}.zp-heading>p{font-size:12px;color:#858a93;margin:0 0 3px}
+.zp-benefits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.zp-benefit{position:relative;display:flex;align-items:flex-start;gap:14px;padding:19px;border:1px solid #e7e8ec;border-radius:14px;background:#fff;min-height:112px}
+.zp-benefit-featured{grid-column:1/-1;background:linear-gradient(110deg,#fff,#fffaf0);border-color:#ead9ad}
+.zp-benefit-icon{flex:0 0 42px;display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:#f1f2f5;color:#777e8b;font-size:21px;font-weight:900}
+.zp-benefit-icon.zp-gold{background:linear-gradient(145deg,#ffedb9,#e0b95d);color:#624719;font-size:23px}
+.zp-benefit h3{font-size:14px;margin:2px 0 6px}.zp-benefit p{font-size:12px;line-height:1.55;color:#747984;margin:0;max-width:610px}
+.zp-included{margin-left:auto;padding:6px 8px;border-radius:20px;background:#fff0c9;color:#927023;font-size:9px;font-weight:900;letter-spacing:.08em;white-space:nowrap}
+.zp-bottom{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:28px;padding:24px 26px;border-radius:16px;background:#202638;color:#fff}
+.zp-bottom h2{font-size:21px;margin:7px 0}.zp-bottom p{font-size:12px;color:#c4c8d1;margin:0;line-height:1.5}
+.zp-bottom-price{display:grid;grid-template-columns:auto auto;align-items:center;column-gap:9px;min-width:190px}
+.zp-bottom-price strong{font-size:30px}.zp-bottom-price span{font-size:11px;color:#d5c59f}
+.zp-bottom-price button{grid-column:1/-1;margin-top:10px;padding:10px 14px;border:0;border-radius:8px;background:#f0d18a;color:#322714;font-weight:900;cursor:pointer}
+.zp-footnote{text-align:center;color:#8b9099;font-size:10px;margin:15px 0 0}
+@media(max-width:760px){.zp-shell{width:calc(100% - 22px);margin:14px auto 38px}.zp-hero{padding:25px 22px;min-height:0}.zp-hero-copy{margin-top:27px;max-width:100%}.zp-emblem{position:relative;right:auto;top:auto;transform:none;width:auto;height:auto;margin:25px auto 0}.zp-emblem-ring{width:105px;height:105px}.zp-emblem-ring:before{width:86px;height:86px}.zp-emblem-ring span{font-size:62px}.zp-emblem small{font-size:8px}.zp-benefits{grid-template-columns:1fr}.zp-benefit-featured{grid-column:auto}.zp-heading{align-items:flex-start;flex-direction:column;gap:5px}.zp-bottom{align-items:flex-start;flex-direction:column}.zp-bottom-price{width:100%}.zp-included{font-size:8px}}
+</style>
+<script id="zorblox-plus-script">
+(function(){
+ 'use strict';
+ var BAL='zorblox_robux_v1',SUB='zorblox_plus_subscription_v1',COST=500;
+ var view=document.getElementById('zorblox-plus-view');if(!view)return;
+ var buy=view.querySelector('#zplus-buy'),buy2=view.querySelector('#zplus-buy-secondary'),status=view.querySelector('#zplus-status');
+ function balance(){return Math.max(0,parseInt(localStorage.getItem(BAL)||'0',10)||0)}
+ function readSub(){try{return JSON.parse(localStorage.getItem(SUB)||'null')}catch(e){return null}}
+ function active(){var x=readSub();return !!(x&&Number(x.expiresAt)>Date.now())}
+ function date(ts){return new Date(ts).toLocaleDateString('ru-RU',{day:'numeric',month:'long',year:'numeric'})}
+ function setStatus(t){status.textContent=t}
+ function applyBadge(){
+  var enabled=active();
+  document.querySelectorAll('.sp-name').forEach(function(name){
+   var badge=name.querySelector('.zorblox-plus-badge');
+   if(enabled&&!badge){badge=document.createElement('span');badge.className='zorblox-plus-badge';badge.textContent='R';badge.title='Zorblox Plus';name.appendChild(badge)}
+   if(!enabled&&badge)badge.remove();
+  });
+ }
+ function update(){
+  var sub=readSub(),on=active(),label=on?'PLUS':'FREE';
+  buy.disabled=on;buy.textContent=on?'Zorblox Plus активен':'Оформить за 500 Zorbux';buy.querySelector('b').textContent=on?'✓':'→';
+  if(buy2){buy2.disabled=on;buy2.textContent=on?'Подписка активна':'Оформить Plus'}
+  setStatus(on?'Подписка активна до '+date(sub.expiresAt):'Баланс: '+balance().toLocaleString('ru-RU')+' Zorbux');
+  view.querySelector('#zplus-membership-title').textContent=on?'Ты участник Zorblox Plus':'У тебя бесплатный статус';
+  view.querySelector('#zplus-membership-detail').textContent=on?'Золотой значок R активен до '+date(sub.expiresAt):'Оформи Plus за 500 Zorbux и получи значок R возле ника.';
+  var chip=view.querySelector('#zplus-membership-chip');chip.textContent=label;chip.classList.toggle('is-plus',on);
+  applyBadge();
+ }
+ function purchase(){
+  if(active()){update();return}
+  var current=balance();
+  if(current<COST){setStatus('Недостаточно Zorbux. Не хватает '+(COST-current).toLocaleString('ru-RU')+'.');return}
+  if(!window.confirm('Оформить Zorblox Plus на 30 дней за 500 Zorbux?'))return;
+  localStorage.setItem(BAL,String(current-COST));
+  var now=Date.now(),expires=now+30*24*60*60*1000;
+  localStorage.setItem(SUB,JSON.stringify({startedAt:now,expiresAt:expires}));
+  try{var hist=JSON.parse(localStorage.getItem('zorblox_redeemed_v1')||'[]');if(!Array.isArray(hist))hist=[];hist.unshift({code:'ZORBLOX PLUS',amount:-COST,ts:now,type:'plus_purchase'});localStorage.setItem('zorblox_redeemed_v1',JSON.stringify(hist.slice(0,50)))}catch(e){}
+  update();
+  if(window.zorbloxRefreshRobux)window.zorbloxRefreshRobux();
+  if(window.zorbloxRenderTransactions)window.zorbloxRenderTransactions();
+  setStatus('Готово! Zorblox Plus активирован на 30 дней.');
+ }
+ buy.addEventListener('click',purchase);if(buy2)buy2.addEventListener('click',purchase);
+ window.addEventListener('storage',update);
+ var profile=document.getElementById('zorblox-profile-view');
+ if(profile&&window.MutationObserver)new MutationObserver(applyBadge).observe(profile,{childList:true,subtree:true});
+ update();window.zorbloxPlusUpdate=update;
+})();
+</script>
+
 <script id="zorblox-local-navigation">
 (function(){
-  const views={home:document.getElementById('zorblox-home-view'),profile:document.getElementById('zorblox-profile-view'),marketplace:document.getElementById('zorblox-marketplace-view'),friends:document.getElementById('zorblox-friends-view'),redeem:document.getElementById('zorblox-redeem-view'),transactions:document.getElementById('zorblox-transactions-view')};
+  const views={home:document.getElementById('zorblox-home-view'),plus:document.getElementById('zorblox-plus-view'),charts:document.getElementById('zorblox-charts-view'),profile:document.getElementById('zorblox-profile-view'),marketplace:document.getElementById('zorblox-marketplace-view'),friends:document.getElementById('zorblox-friends-view'),redeem:document.getElementById('zorblox-redeem-view'),transactions:document.getElementById('zorblox-transactions-view'),daily:document.getElementById('zorblox-daily-view')};
   if(!views.home||!views.profile)return;
-  const titles={home:'Home | Zorblox',profile:'Zorblox | Profile',marketplace:'Marketplace | Zorblox',friends:'Friends | Zorblox',redeem:'Redeem | Zorblox',transactions:'Transactions | Zorblox'};
-  const pages={home:'Home',profile:'Profile',marketplace:'Marketplace',friends:'Friends',redeem:'Redeem',transactions:'Transactions'};
+  const titles={home:'Home | Zorblox',plus:'Zorblox Plus | Zorblox',charts:'Charts | Zorblox',profile:'Zorblox | Profile',marketplace:'Marketplace | Zorblox',friends:'Friends | Zorblox',redeem:'Redeem | Zorblox',transactions:'Transactions | Zorblox',daily:'Daily Rewards | Zorblox'};
+  const pages={home:'Home',plus:'Zorblox Plus',charts:'Charts',profile:'Profile',marketplace:'Marketplace',friends:'Friends',redeem:'Redeem',transactions:'Transactions',daily:'Daily Rewards'};
   function showPage(which,noPush){
     if(!views[which])which='home';
     Object.keys(views).forEach(function(k){if(views[k])views[k].hidden=(k!==which)});
@@ -1456,14 +1649,18 @@
     const a=e.target.closest('a');
     if(!a)return;
     const href=(a.getAttribute('href')||'').toLowerCase();
+    const customPage=a.getAttribute('data-zpage');
+    if(customPage&&views[customPage]){e.preventDefault();e.stopPropagation();showPage(customPage);if(customPage==='transactions'&&window.zorbloxRenderTransactions)window.zorbloxRenderTransactions();return;}
     if(isRedeemLink(a)){e.preventDefault();e.stopPropagation();showPage('redeem');return;}
+    if(a.id==='nav-plus-md-link'||a.id==='nav-plus-sm-link'||/\/plus(?:[?#]|$)|#plus/.test(href)||/zorblox plus/.test(labelOf(a))){e.preventDefault();e.stopPropagation();showPage('plus');if(window.zorbloxPlusUpdate)window.zorbloxPlusUpdate();return;}
+    if(a.id==='nav-charts-md-link'||a.id==='nav-charts-sm-link'||/\/charts(?:[?#]|$)|#charts/.test(href)||/^charts$/.test(labelOf(a))){e.preventDefault();e.stopPropagation();showPage('charts');if(window.zorbloxLoadCharts)window.zorbloxLoadCharts();return;}
     if(a.id==='nav-marketplace-md-link'||a.id==='nav-marketplace-sm-link'||/\/catalog(?:[?#]|$)|#marketplace/.test(href)||/\bmarketplace\b/.test(labelOf(a))){e.preventDefault();e.stopPropagation();showPage('marketplace');return;}
     if(/#transactions|\/transactions/.test(href)||/\btransactions\b/.test(labelOf(a))){e.preventDefault();e.stopPropagation();showPage('transactions');if(window.zorbloxRenderTransactions)window.zorbloxRenderTransactions();return;}
     if(isFriendsLink(a)){e.preventDefault();e.stopPropagation();showPage('friends');return;}
     const isLogo=a.id==='nav-logo-link'||a.classList.contains('navbar-brand');
     const isHome=href==='/home'||href.endsWith('#home')||isLogo||/\bhome\b/.test((a.innerText||'').toLowerCase());
     if(isHome){e.preventDefault();showPage('home');return;}
-    if(isProfileLink(a)){e.preventDefault();showPage('profile');return;}
+    if(isProfileLink(a)){e.preventDefault();showPage('profile');if(window.zorbloxPlusUpdate)window.zorbloxPlusUpdate();return;}
   },true);
   window.addEventListener('popstate',function(e){
     const w=e.state&&e.state.zorbloxPage;
@@ -1570,6 +1767,216 @@
 .zmarket-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:18px}
 @media(max-width:760px){.zmarket-page{padding:20px 16px 55px}.zmarket-heading h1{font-size:28px}.zmarket-layout{grid-template-columns:1fr;gap:18px}.zmarket-sidebar{border-right:0;border-bottom:1px solid #e5e5e5;padding:0 0 14px;display:flex;gap:6px;overflow-x:auto;white-space:nowrap}.zmarket-sidebar h2,.zmarket-side-divider,.zmarket-check{display:none}.zmarket-category{width:auto;flex:0 0 auto;padding:9px 13px}.zmarket-results-head{align-items:flex-start;flex-direction:column}.zmarket-search-row{gap:7px}.zmarket-search-button{padding:0 14px}.zmarket-empty{min-height:290px}}
 </style>
+
+
+<script id="zorblox-live-charts">
+(function(){
+ 'use strict';
+ var root=document.getElementById('zorblox-charts-view');
+ if(!root)return;
+ var grid=document.getElementById('zcharts-grid');
+ var status=document.getElementById('zcharts-status');
+ var updated=document.getElementById('zcharts-updated');
+ var activeSort='top-playing-now', busy=false, cache={};
+ var sortNames={'top-playing-now':'Top Playing Now','top-trending':'Top Trending','up-and-coming':'Up-and-Coming','top-revisited':'Top Revisited','fun-with-friends':'Fun With Friends'};
+ function session(){return 'zorblox-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,10)}
+ function fmt(n){n=Number(n)||0;return n.toLocaleString('en-US')}
+ function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+ function getRows(data){
+   var found=[];
+   function walk(x,depth){
+     if(!x||depth>7)return;
+     if(Array.isArray(x)){x.forEach(function(v){walk(v,depth+1)});return}
+     if(typeof x!=='object')return;
+     var id=x.universeId||x.universeID||x.UniverseId||x.universe_id;
+     var name=x.name||x.Name||x.gameName||x.title;
+     if(id&&name){found.push(x);return}
+     Object.keys(x).forEach(function(k){var v=x[k];if(v&&typeof v==='object')walk(v,depth+1)});
+   }
+   walk(data,0);
+   var seen={};return found.filter(function(x){var id=String(x.universeId||x.universeID||x.UniverseId||x.universe_id);if(seen[id])return false;seen[id]=1;return true}).slice(0,50);
+ }
+ function gameId(x){return x.universeId||x.universeID||x.UniverseId||x.universe_id}
+ function players(x){return x.playerCount??x.playing??x.concurrentPlayers??x.player_count??0}
+ function votes(x){var up=x.totalUpVotes??x.upVotes??x.votesUp??x.up_votes;var down=x.totalDownVotes??x.downVotes??x.votesDown??x.down_votes;return up!=null&&down!=null?Math.round(Number(up)/(Number(up)+Number(down)||1)*100)+'% liked':''}
+ function setStatus(msg,kind){status.className='zcharts-status'+(kind?' '+kind:'');status.textContent=msg}
+ function render(rows){
+   if(!rows.length){grid.innerHTML='';setStatus('No chart entries were returned. Try refreshing in a moment.','error');return}
+   grid.innerHTML=rows.map(function(x,i){
+     var id=gameId(x),title=x.name||x.Name||x.gameName||x.title||'Untitled experience';
+     var thumb=x.imageUrl||x.thumbnailUrl||x.iconImageUrl||'';
+     var count=players(x),rating=votes(x);
+     var href='https://www.roblox.com/games/'+encodeURIComponent(x.rootPlaceId||x.placeId||id);
+     return '<a class="zcharts-card" href="'+href+'" target="_blank" rel="noopener noreferrer"><div class="zcharts-thumb">'+(thumb?'<img loading="lazy" src="'+esc(thumb)+'" alt="">':'<span>▦</span>')+'<span class="zcharts-rank">#'+(i+1)+'</span></div><div class="zcharts-card-body"><strong>'+esc(title)+'</strong><div class="zcharts-meta"><span>◉ '+fmt(count)+' playing</span>'+(rating?'<span>'+esc(rating)+'</span>':'')+'</div><small>'+esc(x.creatorName||x.creator&&x.creator.name||'Roblox experience')+'</small></div></a>';
+   }).join('');
+   setStatus(rows.length+' experiences loaded','success');
+   updated.textContent='Updated '+new Date().toLocaleTimeString();
+ }
+ async function load(sort,force){
+   if(busy)return;
+   activeSort=sort||activeSort;
+   document.querySelectorAll('.zcharts-tab').forEach(function(b){b.classList.toggle('active',b.dataset.sort===activeSort)});
+   if(!force&&cache[activeSort]){render(cache[activeSort]);return}
+   busy=true;grid.innerHTML='';setStatus('Loading '+(sortNames[activeSort]||'charts')+'…');
+   var sid=session();
+   try{
+     var url='https://apis.roblox.com/explore-api/v1/get-sort-content?sessionId='+encodeURIComponent(sid)+'&sortId='+encodeURIComponent(activeSort)+'&device=computer&country=all';
+     var res=await fetch(url,{headers:{'Accept':'application/json'},cache:'no-store'});
+     if(!res.ok)throw new Error('Chart service returned HTTP '+res.status);
+     var data=await res.json(), rows=getRows(data);
+     if(!rows.length)throw new Error('The chart response did not contain game entries.');
+     // Enrich chart cards with current public metadata and thumbnails where available.
+     var ids=rows.map(gameId).filter(Boolean).slice(0,50);
+     try{
+       var detailsRes=await fetch('https://games.roblox.com/v1/games?universeIds='+ids.join(','),{cache:'no-store'});
+       if(detailsRes.ok){var details=await detailsRes.json();var byId={};(details.data||[]).forEach(function(g){byId[String(g.id)]=g});rows=rows.map(function(x){var g=byId[String(gameId(x))];return g?Object.assign({},x,{name:g.name||x.name,playing:g.playing??players(x),creatorName:g.creator&&g.creator.name||x.creatorName,rootPlaceId:g.rootPlaceId||x.rootPlaceId}):x})}
+     }catch(e){}
+     try{
+       var thumbRes=await fetch('https://thumbnails.roblox.com/v1/games/icons?universeIds='+ids.join(',')+'&returnPolicy=PlaceHolder&size=150x150&format=Png&isCircular=false',{cache:'no-store'});
+       if(thumbRes.ok){var thumbs=await thumbRes.json(),map={};(thumbs.data||[]).forEach(function(t){map[String(t.targetId)]=t.imageUrl});rows=rows.map(function(x){return Object.assign({},x,{imageUrl:map[String(gameId(x))]||x.imageUrl})})}
+     }catch(e){}
+     cache[activeSort]=rows;render(rows);
+   }catch(err){
+     setStatus('Could not load live charts. '+(err&&err.message?err.message:'Check your connection.')+' The chart service may be temporarily unavailable.','error');
+     grid.innerHTML='<div class="zcharts-empty"><div>▦</div><strong>Charts are temporarily unavailable</strong><p>Check your internet connection and press Refresh. No made-up rankings are shown.</p></div>';
+   }finally{busy=false}
+ }
+ document.querySelectorAll('.zcharts-tab').forEach(function(b){b.addEventListener('click',function(){load(b.dataset.sort,true)})});
+ document.getElementById('zcharts-refresh').addEventListener('click',function(){load(activeSort,true)});
+ window.zorbloxLoadCharts=function(){load(activeSort,false)};
+ if(location.hash==='#charts')load(activeSort,false);
+})();
+</script>
+<style id="zorblox-live-charts-style">
+#zorblox-charts-view[hidden]{display:none!important}
+.zcharts-page{max-width:1600px}
+.zcharts-toolbar{display:flex;gap:8px;overflow-x:auto;padding:2px 0 15px;margin-bottom:12px;border-bottom:1px solid #e8e8e8}
+.zcharts-tab{flex:0 0 auto;border:0;border-radius:7px;background:transparent;padding:10px 14px;color:#555;font:600 13px Builder Sans,Arial,sans-serif;cursor:pointer}
+.zcharts-tab:hover{background:#f3f3f3}.zcharts-tab.active{background:#e9e9ea;color:#191b1f;font-weight:750}
+.zcharts-status{display:flex;align-items:center;gap:9px;min-height:42px;color:#777;font-size:13px}
+.zcharts-status.success{color:#287a45}.zcharts-status.error{color:#b34a42}
+.zcharts-spinner{width:15px;height:15px;border:2px solid #ddd;border-top-color:#555;border-radius:50%;animation:zcharts-spin .8s linear infinite}
+@keyframes zcharts-spin{to{transform:rotate(360deg)}}
+.zcharts-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:16px}
+.zcharts-card{display:block;min-width:0;overflow:hidden;border:1px solid #e7e7e7;border-radius:9px;background:#fff;color:#222;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.zcharts-card:hover{transform:translateY(-2px);box-shadow:0 5px 18px rgba(0,0,0,.09);text-decoration:none}
+.zcharts-thumb{height:auto;aspect-ratio:16/10;position:relative;background:#f1f2f3;display:grid;place-items:center;overflow:hidden}
+.zcharts-thumb img{width:100%;height:100%;object-fit:cover}.zcharts-thumb>span:not(.zcharts-rank){font-size:38px;color:#999}
+.zcharts-rank{position:absolute;top:8px;left:8px;padding:4px 7px;border-radius:5px;background:rgba(20,20,20,.78);color:#fff;font-size:11px;font-weight:700}
+.zcharts-card-body{padding:11px 12px 13px}.zcharts-card-body strong{display:block;font-size:14px;line-height:1.35;min-height:37px;overflow-wrap:anywhere}
+.zcharts-meta{display:flex;justify-content:space-between;gap:8px;margin-top:8px;font-size:12px;color:#555}.zcharts-card-body small{display:block;margin-top:7px;color:#888;font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.zcharts-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:20px;color:#888;font-size:11px}
+.zcharts-footer button{border:1px solid #d8d8d8;border-radius:7px;background:#fff;padding:8px 13px;color:#333;font:600 12px Builder Sans,Arial,sans-serif;cursor:pointer}
+.zcharts-empty{grid-column:1/-1;min-height:220px;border:1px solid #eee;border-radius:9px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:25px;color:#666}
+.zcharts-empty div{font-size:38px;color:#999;margin-bottom:8px}.zcharts-empty strong{font-size:16px;color:#333}.zcharts-empty p{font-size:13px;max-width:380px;line-height:1.5}
+@media(max-width:600px){.zcharts-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.zcharts-card-body{padding:9px}.zcharts-meta{font-size:10px}.zcharts-card-body strong{font-size:12px}}
+</style>
+
+
+<style id="zorblox-navigation-daily-style">
+#nav-plus-md-link,#nav-plus-sm-link{display:none!important}
+#zorblox-navigation{position:relative;z-index:20;background:#fff;border-bottom:1px solid #e8e8eb}
+.zn-top{height:54px;display:flex;align-items:center;justify-content:center;gap:clamp(12px,2.4vw,34px);padding:0 12px;white-space:nowrap;overflow-x:auto}
+.zn-top a,.zn-side a{color:#303238;text-decoration:none;font-size:14px;font-weight:650}
+.zn-top a{height:54px;display:flex;align-items:center;border-bottom:2px solid transparent}
+.zn-top a:hover,.zn-top a:focus{color:#335fff;border-bottom-color:#335fff}
+.zn-side{position:fixed;z-index:100;left:12px;top:118px;width:190px;padding:15px 10px;background:#fff;border:1px solid #e9e9ed;border-radius:13px;box-shadow:0 5px 24px rgba(20,25,40,.07);display:flex;flex-direction:column;gap:5px}
+.zn-side-title{font-size:10px;letter-spacing:.15em;font-weight:900;color:#92949a;padding:3px 10px 9px}
+.zn-side a{display:flex;align-items:center;gap:10px;padding:11px 10px;border-radius:8px}
+.zn-side a:hover{background:#f3f4f6;color:#335fff}
+.zn-side a span{width:19px;text-align:center;font-size:17px}
+#container-main{padding-left:205px!important}
+#zorblox-daily-view[hidden]{display:none!important}
+#zorblox-daily-view{width:100%;font-family:Builder Sans,Arial,sans-serif;color:#202126}
+.zd-page{max-width:1050px;margin:34px auto 70px;padding:0 28px}
+.zd-hero{position:relative;overflow:hidden;border-radius:20px;padding:42px 46px;background:#fff;border:1px solid #ededf0;box-shadow:0 8px 35px rgba(20,20,30,.035)}
+.zd-hero:after{content:"";position:absolute;right:-60px;top:-160px;width:420px;height:420px;border-radius:50%;border:1px solid #f0f0f2;box-shadow:0 0 0 28px #fafafa,0 0 0 58px #fcfcfc;pointer-events:none}
+.zd-eyebrow{font-size:11px;letter-spacing:.17em;font-weight:850;color:#777b84}
+.zd-hero h1{font-size:clamp(30px,4vw,48px);line-height:1.08;letter-spacing:-.045em;margin:15px 0 12px;font-weight:850}
+.zd-hero p{font-size:15px;color:#777b84;max-width:590px;line-height:1.55;margin:0}
+.zd-balance{margin-top:30px;display:flex;align-items:center;gap:18px}
+.zd-balance>span{font-size:10px;letter-spacing:.13em;font-weight:800;color:#858992}
+.zd-balance strong{font-size:25px;display:flex;align-items:center;gap:8px}
+.zd-section-head{display:flex;align-items:center;justify-content:space-between;gap:15px;margin:34px 0 17px}
+.zd-section-head h2{font-size:22px;margin:0 0 5px;letter-spacing:-.025em}
+.zd-section-head p{margin:0;color:#858992;font-size:13px}
+.zd-streak{font-size:12px;font-weight:750;background:#f0f1f3;border-radius:20px;padding:8px 12px;white-space:nowrap}
+.zd-rewards{display:flex;flex-direction:column;gap:0;background:#f7f7f8;border-radius:16px;padding:8px 20px}
+.zd-reward{min-height:59px;padding:10px 4px;border:0;border-bottom:1px solid #e8e8eb;border-radius:0;background:transparent;display:grid;grid-template-columns:110px 1fr auto;align-items:center;gap:12px}
+.zd-reward:last-child{border-bottom:0}
+.zd-reward>span{font-size:12px;letter-spacing:0;color:#282a30}
+.zd-reward strong{font-size:22px}
+.zd-reward small{display:none}
+.zd-reward.is-next{border:0;border-bottom:1px solid #dfe4ff;background:transparent}
+.zd-reward.is-done{background:transparent}
+.zd-reward.is-done>span:after{content:" ✓";color:#335fff}
+.zd-reward{min-height:130px;padding:17px 18px;border:1px solid #e9e9ed;border-radius:13px;background:#f8f8f9;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:7px;box-sizing:border-box}
+.zd-reward>span{font-size:10px;font-weight:850;letter-spacing:.1em;color:#858992}
+.zd-reward strong{font-size:25px;letter-spacing:-.04em}
+.zd-reward small{font-size:9px;font-weight:850;letter-spacing:.13em;color:#9699a0}
+.zd-reward.is-next{border:2px solid #335fff;background:#fff}
+.zd-reward.is-done{background:#f0f4ff;border-color:#dbe4ff}
+.zd-reward.is-done>span:after{content:" ✓";color:#335fff}
+.zd-claim-wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:18px;padding:22px 24px;border-radius:14px;background:#f5f5f6}
+.zd-claim-wrap strong{font-size:16px}.zd-claim-wrap p{font-size:13px;color:#777b84;margin:5px 0 0}
+#zd-claim{border:0;border-radius:9px;background:#335fff;color:#fff;padding:14px 25px;font-size:14px;font-weight:800;cursor:pointer;min-width:190px}
+#zd-claim:hover:not(:disabled){background:#244be0}
+#zd-claim:disabled{background:#d9dbe0;color:#666a72;cursor:not-allowed}
+.zd-foot{font-size:11px;line-height:1.5;color:#999da5;margin:17px 0}
+@media(max-width:900px){.zn-top{justify-content:flex-start}.zn-side{position:static;width:auto;margin:10px 12px;flex-direction:row;align-items:center;flex-wrap:wrap}.zn-side-title{padding:3px 8px}.zn-side a{padding:8px}.zn-side a span{display:none}#container-main{padding-left:0!important}.zd-page{padding:0 14px}.zd-rewards{display:flex;flex-direction:column}}
+@media(max-width:520px){.zd-hero{padding:28px 23px}.zd-section-head{align-items:flex-start;flex-direction:column}.zd-claim-wrap{align-items:stretch;flex-direction:column}.zd-claim-wrap button{width:100%}.zd-reward{min-height:58px;padding:10px 4px;grid-template-columns:76px 1fr auto}.zd-reward strong{font-size:20px}}
+</style>
+<script id="zorblox-daily-rewards-script">
+(function(){
+ 'use strict';
+ var BAL='zorblox_robux_v1',HIST='zorblox_redeemed_v1',STATE='zorblox_daily_rewards_v1';
+ var rewards=[500,1000,5000,10000,50000,100000,500000];
+ var view=document.getElementById('zorblox-daily-view');if(!view)return;
+ var claim=document.getElementById('zd-claim'),balanceEl=document.getElementById('zd-balance');
+ function moscowDay(){
+  var parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Moscow',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
+  var o={};parts.forEach(function(p){o[p.type]=p.value});return o.year+'-'+o.month+'-'+o.day;
+ }
+ function shiftDay(day,delta){var d=new Date(day+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+delta);return d.toISOString().slice(0,10)}
+ function readState(){try{return JSON.parse(localStorage.getItem(STATE)||'{}')||{}}catch(e){return {}}}
+ function balance(){return Math.max(0,parseInt(localStorage.getItem(BAL)||'0',10)||0)}
+ function fmt(n){return Number(n||0).toLocaleString('ru-RU')}
+ function readHistory(){try{var x=JSON.parse(localStorage.getItem(HIST)||'[]');return Array.isArray(x)?x:[]}catch(e){return []}}
+ function progress(){
+  var st=readState(),today=moscowDay(),day=Number(st.day)||0,last=st.lastClaim||'';
+  if(!last)return {day:0,claimed:false};
+  if(last===today)return {day:Math.min(7,day),claimed:true};
+  if(last===shiftDay(today,-1))return {day:day>=7?0:Math.min(7,day),claimed:false};
+  return {day:0,claimed:false};
+ }
+ function render(){
+  var pr=progress(),next=pr.claimed?pr.day:Math.min(7,pr.day+1);
+  balanceEl.textContent=fmt(balance());document.getElementById('zd-streak').textContent='Серия: '+pr.day+'/7';
+  view.querySelectorAll('.zd-reward').forEach(function(card,i){card.classList.toggle('is-done',i<pr.day);card.classList.toggle('is-next',!pr.claimed&&i===next-1)});
+  if(pr.claimed){document.getElementById('zd-next-title').textContent='Награда уже получена';document.getElementById('zd-next-desc').textContent='Следующая награда станет доступна после 00:00 по Москве.';claim.textContent='Уже получено сегодня';claim.disabled=true}
+  else{document.getElementById('zd-next-title').textContent='Награда за день '+next+': '+fmt(rewards[next-1])+' Zorbux';document.getElementById('zd-next-desc').textContent=pr.day===0&&readState().lastClaim?'Серия прервана. Начни заново с первого дня.':'Забери награду за сегодняшний вход.';claim.textContent='Забрать '+fmt(rewards[next-1])+' Zorbux';claim.disabled=false}
+ }
+ claim.addEventListener('click',function(){
+  var pr=progress();if(pr.claimed)return;
+  var next=Math.min(7,pr.day+1),amount=rewards[next-1],newBalance=balance()+amount;
+  localStorage.setItem(BAL,String(newBalance));localStorage.setItem(STATE,JSON.stringify({day:next,lastClaim:moscowDay()}));
+  var hist=readHistory();hist.unshift({code:'DAILY REWARD',amount:amount,ts:Date.now(),type:'daily_reward',day:next});localStorage.setItem(HIST,JSON.stringify(hist.slice(0,200)));
+  render();if(window.zorbloxRefreshRobux)window.zorbloxRefreshRobux();if(window.zorbloxRenderTransactions)window.zorbloxRenderTransactions();
+ });
+ window.addEventListener('storage',render);render();window.zorbloxRenderDaily=render;
+})();
+</script>
+
+
+<script id="zorblox-open-daily-from-balance">
+(function(){
+ document.addEventListener('click',function(e){
+  var hit=e.target.closest('#navigation-robux-container,#navigation-robux-mobile-container,#nav-robux-amount,#nav-robux-balance,[data-zx-robux]');
+  if(!hit)return;
+  if(window.zorbloxShow){e.preventDefault();e.stopPropagation();window.zorbloxShow('daily');if(window.zorbloxRenderDaily)window.zorbloxRenderDaily();}
+ },true);
+})();
+</script>
 
 </body>
 </html>
